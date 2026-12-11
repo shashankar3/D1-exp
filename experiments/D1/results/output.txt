@@ -1,0 +1,224 @@
+============================================================================
+D1 EXECUTION LOG
+Output file: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/output.txt
+Run type: MAIN EXPERIMENT
+============================================================================
+============================================================================
+D1 — TIMING CUSUM EXPERIMENT
+RUN TYPE: MAIN EXPERIMENT
+============================================================================
+Started UTC: 2026-12-07T12:27:26.996147+00:00
+Experiment: D1_Timing_CUSUM
+Version: 2.0
+Base seed: 20261207
+Replications per scenario: 20
+Training time: 1000.0
+Pre-drift eligible observations: 100
+Evaluation eligible observations: 100
+Target transition: ('PROCESSING', 'IDLE')
+CUSUM K: 0.5
+CUSUM H: 5.0
+
+----------------------------------------------------------------------------
+LOCKED SCENARIO PLAN
+----------------------------------------------------------------------------
+01. STABLE_BASELINE | type=STABLE | variability=MEDIUM | drift=+0%
+02. POSITIVE_DRIFT_10 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+10%
+03. POSITIVE_DRIFT_20 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+20%
+04. POSITIVE_DRIFT_40 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+40%
+05. NEGATIVE_DRIFT_10 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-10%
+06. NEGATIVE_DRIFT_20 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-20%
+07. NEGATIVE_DRIFT_40 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-40%
+
+Total scenarios: 7
+Total planned replications: 140
+Scenario configuration saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/audit/d1_scenario_configurations.csv
+
+============================================================================
+SCENARIO 1/7: STABLE_BASELINE | type=STABLE | variability=MEDIUM | drift=+0%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/20 | Overall 1/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 5
+Total alarms: 7
+Replication attempt runtime: 8.36 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/20 | Overall 2/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 2
+Total alarms: 2
+Replication attempt runtime: 7.90 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/20 | Overall 3/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 1
+Replication attempt runtime: 8.15 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 4/20 | Overall 4/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 0
+Total alarms: 1
+Replication attempt runtime: 7.79 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 5/20 | Overall 5/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 2
+Replication attempt runtime: 8.56 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 6/20 | Overall 6/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 5
+Replication attempt runtime: 8.13 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 7/20 | Overall 7/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 2
+Total alarms: 4
+Replication attempt runtime: 6.13 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 8/20 | Overall 8/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 3
+Replication attempt runtime: 9.25 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 9/20 | Overall 9/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 4
+Replication attempt runtime: 10.15 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 10/20 | Overall 10/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 6
+Total alarms: 10
+Replication attempt runtime: 9.59 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 11/20 | Overall 11/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 1
+Replication attempt runtime: 8.24 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 12/20 | Overall 12/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 2
+Total alarms: 4
+Replication attempt runtime: 8.77 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 13/20 | Overall 13/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 2
+Total alarms: 2
+Replication attempt runtime: 5.70 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 14/20 | Overall 14/140
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 2
+Replication attempt runtime: 6.77 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 15/20 | Overall 15/140
+----------------------------------------------------------------------------
+
+============================================================================
+FATAL EXPERIMENT ERROR
+============================================================================
+Traceback (most recent call last):
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_a/models/workstation.py", line 910, in process_job
+    self.emit_event(
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_a/models/workstation.py", line 495, in emit_event
+    self.event_receiver.receive(
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_b/digital_twin.py", line 233, in receive
+    return self.event_receiver.receive(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_b/receiver/event_receiver.py", line 424, in receive
+    self.behaviour_estimator.observe(event)
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_b/estimation/behaviour_estimator.py", line 731, in observe
+    self.__learn_processing()
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_b/estimation/behaviour_estimator.py", line 1071, in __learn_processing
+    self.__fit_distribution(
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_b/estimation/behaviour_estimator.py", line 762, in __fit_distribution
+    self.distribution_fitter.fit(
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/system_b/estimation/distribution_fitter.py", line 88, in fit
+    stats.lognorm(
+  File "/opt/anaconda3/lib/python3.11/site-packages/scipy/stats/_distn_infrastructure.py", line 849, in __call__
+    return self.freeze(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/site-packages/scipy/stats/_distn_infrastructure.py", line 844, in freeze
+    return rv_continuous_frozen(self, *args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/site-packages/scipy/stats/_distn_infrastructure.py", line 463, in __init__
+    self.dist = dist.__class__(**dist._updated_ctor_param())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/site-packages/scipy/stats/_distn_infrastructure.py", line 1828, in __init__
+    self._attach_methods()
+  File "/opt/anaconda3/lib/python3.11/site-packages/scipy/stats/_distn_infrastructure.py", line 1862, in _attach_methods
+    self._attach_argparser_methods()
+  File "/opt/anaconda3/lib/python3.11/site-packages/scipy/stats/_distn_infrastructure.py", line 693, in _attach_argparser_methods
+    exec(self._parse_arg_template, ns)
+  File "<string>", line 0, in <module>
+KeyboardInterrupt
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/run_experiment.py", line 793, in main
+    execute_experiment(
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/run_experiment.py", line 472, in execute_experiment
+    replication = run_replication(
+                  ^^^^^^^^^^^^^^^^
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/common/replication_controller.py", line 437, in run_replication
+    env.run(
+  File "/opt/anaconda3/lib/python3.11/site-packages/simpy/core.py", line 254, in run
+    self.step()
+  File "/opt/anaconda3/lib/python3.11/site-packages/simpy/core.py", line 212, in step
+    raise exc
+KeyboardInterrupt

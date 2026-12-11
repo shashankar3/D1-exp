@@ -1,0 +1,11 @@
+{
+    "received_events": 1806,
+    "state_transition_events": 768,
+    "actual_state_transitions": 768,
+    "transitions_with_active_prediction": 599,
+    "transitions_without_active_prediction": 0,
+    "correct_state_predictions": 599,
+    "incorrect_state_predictions": 0,
+    "drift_eligible_predictions": 599,
+    "timing_monitoring_records": 599
+}

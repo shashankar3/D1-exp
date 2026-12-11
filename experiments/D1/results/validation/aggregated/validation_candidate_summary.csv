@@ -1,0 +1,4 @@
+candidate_id,K,H,completed_replications,stable_replications,stable_false_alarm_replications,stable_false_alarm_proportion,stable_mean_evaluation_alarms_per_100,baseline_alarms_across_all_replications,drift_replications,correct_direction_detections,drift_detection_rate,missed_drift_replications,mean_detection_delay_successes_only,median_detection_delay_successes_only,wrong_direction_alarm_count,repeated_evaluation_alarms_across_drift_reps
+C1_K1_H4,1.0,4.0,140,20,11,0.55,1.0,84,120,120,1.0,0,7.991666666666666,3.0,0,3285
+C2_K075_H5,0.75,5.0,140,20,11,0.55,1.15,101,120,120,1.0,0,7.066666666666666,4.0,0,3109
+C3_K05_H7,0.5,7.0,140,20,11,0.55,1.1,119,120,120,1.0,0,6.983333333333333,5.0,0,2673

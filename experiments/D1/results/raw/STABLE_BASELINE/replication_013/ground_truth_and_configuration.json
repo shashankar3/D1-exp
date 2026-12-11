@@ -1,0 +1,74 @@
+{
+    "scenario": {
+        "scenario_id": "STABLE_BASELINE",
+        "scenario_type": "STABLE",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": 0.0,
+        "drift_multiplier": 1.0,
+        "has_drift": false,
+        "drift_direction": "NONE",
+        "drift_magnitude_percent": 0.0
+    },
+    "ground_truth": {
+        "scenario_id": "STABLE_BASELINE",
+        "scenario_type": "STABLE",
+        "drift_fraction": 0.0,
+        "drift_multiplier": 1.0,
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "target_transition": [
+            "PROCESSING",
+            "IDLE"
+        ],
+        "replication_index": 13,
+        "seed_map": {
+            "system_a_behaviour": 20391308,
+            "system_a_workstation": 20391418,
+            "system_a_jobs": 20391514,
+            "system_a_workers": 20391608,
+            "system_b_markov": 20391710,
+            "system_b_prediction": 20391808
+        }
+    },
+    "injector_status": {
+        "drift_fraction": 0.0,
+        "multiplier": 1.0,
+        "active": false,
+        "activation_timestamp": null,
+        "total_processing_durations": 255,
+        "affected_processing_durations": 0,
+        "first_affected_job_id": null,
+        "first_affected_worker_id": null,
+        "first_affected_timestamp": null
+    },
+    "detector_status": {
+        "reference_value": 0.5,
+        "threshold": 5.0,
+        "positive_cusum": 0.8428339569363743,
+        "negative_cusum": 0.0,
+        "observed_errors": 100,
+        "detected_drifts": 1
+    },
+    "seed_map": {
+        "system_a_behaviour": 20391308,
+        "system_a_workstation": 20391418,
+        "system_a_jobs": 20391514,
+        "system_a_workers": 20391608,
+        "system_b_markov": 20391710,
+        "system_b_prediction": 20391808
+    },
+    "configuration": {
+        "target_transition": [
+            "PROCESSING",
+            "IDLE"
+        ],
+        "training_time": 1000.0,
+        "pre_drift_observations": 100,
+        "evaluation_observations": 100,
+        "cusum_reference_value": 0.5,
+        "cusum_threshold": 5.0
+    }
+}

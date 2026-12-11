@@ -1,0 +1,131 @@
+{
+  "input_csv": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_eligible_timing_residuals.csv",
+  "output_directory": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/calibration",
+  "input_rows": 4200,
+  "baseline_replication_phases": 21,
+  "stable_baseline_replications": 3,
+  "evaluation_replication_phases": 21,
+  "candidate_combinations": 72,
+  "selection_basis": "PRE_DRIFT_BASELINE only",
+  "evaluation_use": "Exploratory comparison only; not used for candidate ranking",
+  "original_setting_replay_validation": {
+    "recorded_alarm_file_found": true,
+    "recorded_alarm_count": 550,
+    "replayed_alarm_count": 550,
+    "count_mismatches": [],
+    "counts_match": true
+  },
+  "top_10_baseline_screen_candidates": [
+    {
+      "baseline_screen_rank": 1,
+      "K": 2.0,
+      "H": 15.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 2,
+      "K": 1.75,
+      "H": 15.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 3,
+      "K": 1.5,
+      "H": 15.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 4,
+      "K": 1.25,
+      "H": 15.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 5,
+      "K": 1.0,
+      "H": 15.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 6,
+      "K": 0.75,
+      "H": 15.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 7,
+      "K": 2.0,
+      "H": 12.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 8,
+      "K": 1.75,
+      "H": 12.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 9,
+      "K": 1.5,
+      "H": 12.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    },
+    {
+      "baseline_screen_rank": 10,
+      "K": 1.25,
+      "H": 12.0,
+      "baseline_replications": 21,
+      "baseline_total_alarms": 0,
+      "baseline_mean_alarms_per_100": 0.0,
+      "stable_replications": 3,
+      "stable_false_alarm_proportion": 0.0,
+      "stable_mean_false_alarms_per_100": 0.0
+    }
+  ],
+  "warning": "Stable false-alarm proportion is based on only three independent stable pilot replications. Treat this as screening, not final calibration evidence. Validate selected K/H on fresh independent stable and drift replications."
+}

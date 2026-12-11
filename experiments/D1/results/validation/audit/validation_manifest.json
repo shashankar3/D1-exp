@@ -1,0 +1,35 @@
+{
+  "experiment": "D1 independent K/H validation",
+  "started_utc": "2026-12-07T23:16:01.972053+00:00",
+  "completed_utc": "2026-12-07T23:34:09.734881+00:00",
+  "validation_base_seed": 20261208,
+  "planned_simulations": 140,
+  "replications_per_scenario": 20,
+  "scenario_count": 7,
+  "candidate_settings": [
+    {
+      "candidate_id": "C1_K1_H4",
+      "K": 1.0,
+      "H": 4.0
+    },
+    {
+      "candidate_id": "C2_K075_H5",
+      "K": 0.75,
+      "H": 5.0
+    },
+    {
+      "candidate_id": "C3_K05_H7",
+      "K": 0.5,
+      "H": 7.0
+    }
+  ],
+  "simulation_detector_setting": {
+    "K": 1.0,
+    "H": 4.0,
+    "note": "Provisional only during collection; candidate comparison uses offline replay."
+  },
+  "completed_replications": 140,
+  "failed_or_incomplete_replications": 0,
+  "residual_rows": 28000,
+  "selection_note": "Candidates were selected using the earlier pilot. This fresh dataset is independent validation data."
+}

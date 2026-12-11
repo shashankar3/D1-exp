@@ -1,0 +1,179 @@
+============================================================================
+D1 — FRESH INDEPENDENT K/H VALIDATION
+Started UTC: 2026-12-07T23:16:01.972053+00:00
+Validation base seed: 20261208
+Replications per scenario: 20
+Planned simulations: 140
+Candidate replay settings:
+  C1_K1_H4: K=1.0, H=4.0
+  C2_K075_H5: K=0.75, H=5.0
+  C3_K05_H7: K=0.5, H=7.0
+Simulation collection uses one fixed provisional detector setting;
+all three candidate settings are applied offline to identical residuals.
+
+SCENARIO 1/7: STABLE_BASELINE
+Run 1/140: STABLE_BASELINE, replication 0
+Run 2/140: STABLE_BASELINE, replication 1
+Run 3/140: STABLE_BASELINE, replication 2
+Run 4/140: STABLE_BASELINE, replication 3
+Run 5/140: STABLE_BASELINE, replication 4
+Run 6/140: STABLE_BASELINE, replication 5
+Run 7/140: STABLE_BASELINE, replication 6
+Run 8/140: STABLE_BASELINE, replication 7
+Run 9/140: STABLE_BASELINE, replication 8
+Run 10/140: STABLE_BASELINE, replication 9
+Run 11/140: STABLE_BASELINE, replication 10
+Run 12/140: STABLE_BASELINE, replication 11
+Run 13/140: STABLE_BASELINE, replication 12
+Run 14/140: STABLE_BASELINE, replication 13
+Run 15/140: STABLE_BASELINE, replication 14
+Run 16/140: STABLE_BASELINE, replication 15
+Run 17/140: STABLE_BASELINE, replication 16
+Run 18/140: STABLE_BASELINE, replication 17
+Run 19/140: STABLE_BASELINE, replication 18
+Run 20/140: STABLE_BASELINE, replication 19
+
+SCENARIO 2/7: POSITIVE_DRIFT_10
+Run 21/140: POSITIVE_DRIFT_10, replication 0
+Run 22/140: POSITIVE_DRIFT_10, replication 1
+Run 23/140: POSITIVE_DRIFT_10, replication 2
+Run 24/140: POSITIVE_DRIFT_10, replication 3
+Run 25/140: POSITIVE_DRIFT_10, replication 4
+Run 26/140: POSITIVE_DRIFT_10, replication 5
+Run 27/140: POSITIVE_DRIFT_10, replication 6
+Run 28/140: POSITIVE_DRIFT_10, replication 7
+Run 29/140: POSITIVE_DRIFT_10, replication 8
+Run 30/140: POSITIVE_DRIFT_10, replication 9
+Run 31/140: POSITIVE_DRIFT_10, replication 10
+Run 32/140: POSITIVE_DRIFT_10, replication 11
+Run 33/140: POSITIVE_DRIFT_10, replication 12
+Run 34/140: POSITIVE_DRIFT_10, replication 13
+Run 35/140: POSITIVE_DRIFT_10, replication 14
+Run 36/140: POSITIVE_DRIFT_10, replication 15
+Run 37/140: POSITIVE_DRIFT_10, replication 16
+Run 38/140: POSITIVE_DRIFT_10, replication 17
+Run 39/140: POSITIVE_DRIFT_10, replication 18
+Run 40/140: POSITIVE_DRIFT_10, replication 19
+
+SCENARIO 3/7: POSITIVE_DRIFT_20
+Run 41/140: POSITIVE_DRIFT_20, replication 0
+Run 42/140: POSITIVE_DRIFT_20, replication 1
+Run 43/140: POSITIVE_DRIFT_20, replication 2
+Run 44/140: POSITIVE_DRIFT_20, replication 3
+Run 45/140: POSITIVE_DRIFT_20, replication 4
+Run 46/140: POSITIVE_DRIFT_20, replication 5
+Run 47/140: POSITIVE_DRIFT_20, replication 6
+Run 48/140: POSITIVE_DRIFT_20, replication 7
+Run 49/140: POSITIVE_DRIFT_20, replication 8
+Run 50/140: POSITIVE_DRIFT_20, replication 9
+Run 51/140: POSITIVE_DRIFT_20, replication 10
+Run 52/140: POSITIVE_DRIFT_20, replication 11
+Run 53/140: POSITIVE_DRIFT_20, replication 12
+Run 54/140: POSITIVE_DRIFT_20, replication 13
+Run 55/140: POSITIVE_DRIFT_20, replication 14
+Run 56/140: POSITIVE_DRIFT_20, replication 15
+Run 57/140: POSITIVE_DRIFT_20, replication 16
+Run 58/140: POSITIVE_DRIFT_20, replication 17
+Run 59/140: POSITIVE_DRIFT_20, replication 18
+Run 60/140: POSITIVE_DRIFT_20, replication 19
+
+SCENARIO 4/7: POSITIVE_DRIFT_40
+Run 61/140: POSITIVE_DRIFT_40, replication 0
+Run 62/140: POSITIVE_DRIFT_40, replication 1
+Run 63/140: POSITIVE_DRIFT_40, replication 2
+Run 64/140: POSITIVE_DRIFT_40, replication 3
+Run 65/140: POSITIVE_DRIFT_40, replication 4
+Run 66/140: POSITIVE_DRIFT_40, replication 5
+Run 67/140: POSITIVE_DRIFT_40, replication 6
+Run 68/140: POSITIVE_DRIFT_40, replication 7
+Run 69/140: POSITIVE_DRIFT_40, replication 8
+Run 70/140: POSITIVE_DRIFT_40, replication 9
+Run 71/140: POSITIVE_DRIFT_40, replication 10
+Run 72/140: POSITIVE_DRIFT_40, replication 11
+Run 73/140: POSITIVE_DRIFT_40, replication 12
+Run 74/140: POSITIVE_DRIFT_40, replication 13
+Run 75/140: POSITIVE_DRIFT_40, replication 14
+Run 76/140: POSITIVE_DRIFT_40, replication 15
+Run 77/140: POSITIVE_DRIFT_40, replication 16
+Run 78/140: POSITIVE_DRIFT_40, replication 17
+Run 79/140: POSITIVE_DRIFT_40, replication 18
+Run 80/140: POSITIVE_DRIFT_40, replication 19
+
+SCENARIO 5/7: NEGATIVE_DRIFT_10
+Run 81/140: NEGATIVE_DRIFT_10, replication 0
+Run 82/140: NEGATIVE_DRIFT_10, replication 1
+Run 83/140: NEGATIVE_DRIFT_10, replication 2
+Run 84/140: NEGATIVE_DRIFT_10, replication 3
+Run 85/140: NEGATIVE_DRIFT_10, replication 4
+Run 86/140: NEGATIVE_DRIFT_10, replication 5
+Run 87/140: NEGATIVE_DRIFT_10, replication 6
+Run 88/140: NEGATIVE_DRIFT_10, replication 7
+Run 89/140: NEGATIVE_DRIFT_10, replication 8
+Run 90/140: NEGATIVE_DRIFT_10, replication 9
+Run 91/140: NEGATIVE_DRIFT_10, replication 10
+Run 92/140: NEGATIVE_DRIFT_10, replication 11
+Run 93/140: NEGATIVE_DRIFT_10, replication 12
+Run 94/140: NEGATIVE_DRIFT_10, replication 13
+Run 95/140: NEGATIVE_DRIFT_10, replication 14
+Run 96/140: NEGATIVE_DRIFT_10, replication 15
+Run 97/140: NEGATIVE_DRIFT_10, replication 16
+Run 98/140: NEGATIVE_DRIFT_10, replication 17
+Run 99/140: NEGATIVE_DRIFT_10, replication 18
+Run 100/140: NEGATIVE_DRIFT_10, replication 19
+
+SCENARIO 6/7: NEGATIVE_DRIFT_20
+Run 101/140: NEGATIVE_DRIFT_20, replication 0
+Run 102/140: NEGATIVE_DRIFT_20, replication 1
+Run 103/140: NEGATIVE_DRIFT_20, replication 2
+Run 104/140: NEGATIVE_DRIFT_20, replication 3
+Run 105/140: NEGATIVE_DRIFT_20, replication 4
+Run 106/140: NEGATIVE_DRIFT_20, replication 5
+Run 107/140: NEGATIVE_DRIFT_20, replication 6
+Run 108/140: NEGATIVE_DRIFT_20, replication 7
+Run 109/140: NEGATIVE_DRIFT_20, replication 8
+Run 110/140: NEGATIVE_DRIFT_20, replication 9
+Run 111/140: NEGATIVE_DRIFT_20, replication 10
+Run 112/140: NEGATIVE_DRIFT_20, replication 11
+Run 113/140: NEGATIVE_DRIFT_20, replication 12
+Run 114/140: NEGATIVE_DRIFT_20, replication 13
+Run 115/140: NEGATIVE_DRIFT_20, replication 14
+Run 116/140: NEGATIVE_DRIFT_20, replication 15
+Run 117/140: NEGATIVE_DRIFT_20, replication 16
+Run 118/140: NEGATIVE_DRIFT_20, replication 17
+Run 119/140: NEGATIVE_DRIFT_20, replication 18
+Run 120/140: NEGATIVE_DRIFT_20, replication 19
+
+SCENARIO 7/7: NEGATIVE_DRIFT_40
+Run 121/140: NEGATIVE_DRIFT_40, replication 0
+Run 122/140: NEGATIVE_DRIFT_40, replication 1
+Run 123/140: NEGATIVE_DRIFT_40, replication 2
+Run 124/140: NEGATIVE_DRIFT_40, replication 3
+Run 125/140: NEGATIVE_DRIFT_40, replication 4
+Run 126/140: NEGATIVE_DRIFT_40, replication 5
+Run 127/140: NEGATIVE_DRIFT_40, replication 6
+Run 128/140: NEGATIVE_DRIFT_40, replication 7
+Run 129/140: NEGATIVE_DRIFT_40, replication 8
+Run 130/140: NEGATIVE_DRIFT_40, replication 9
+Run 131/140: NEGATIVE_DRIFT_40, replication 10
+Run 132/140: NEGATIVE_DRIFT_40, replication 11
+Run 133/140: NEGATIVE_DRIFT_40, replication 12
+Run 134/140: NEGATIVE_DRIFT_40, replication 13
+Run 135/140: NEGATIVE_DRIFT_40, replication 14
+Run 136/140: NEGATIVE_DRIFT_40, replication 15
+Run 137/140: NEGATIVE_DRIFT_40, replication 16
+Run 138/140: NEGATIVE_DRIFT_40, replication 17
+Run 139/140: NEGATIVE_DRIFT_40, replication 18
+Run 140/140: NEGATIVE_DRIFT_40, replication 19
+
+============================================================================
+VALIDATION SUMMARY
+Planned simulations: 140
+Completed simulations: 140
+Failed/incomplete: 0
+Eligible residual rows: 28000
+
+C1_K1_H4 (K=1.0, H=4.0): stable FAR=0.55, drift detection=1.0, mean delay=7.991666666666666, wrong-direction alarms=0
+C2_K075_H5 (K=0.75, H=5.0): stable FAR=0.55, drift detection=1.0, mean delay=7.066666666666666, wrong-direction alarms=0
+C3_K05_H7 (K=0.5, H=7.0): stable FAR=0.55, drift detection=1.0, mean delay=6.983333333333333, wrong-direction alarms=0
+Outputs: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/validation
+No main D1 result files were modified.

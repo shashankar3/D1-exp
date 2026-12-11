@@ -3,16 +3,16 @@ from scipy import stats
 
 
 class ParameterEstimator:
-    
+
 
     MIN_STANDARD_DEVIATION = 1e-8
 
-   
-    # Descriptive Statistics
-    
+
+
+
 
     def descriptive_statistics(self, samples):
-       
+
 
         if samples is None:
 
@@ -52,14 +52,14 @@ class ParameterEstimator:
         }
 
 
-    # Distribution Parameter Estimation
-    
+
+
 
     def estimate(self, samples):
-        
 
-        # Minimum Sample Requirement
-        
+
+
+
 
         if samples is None:
 
@@ -74,9 +74,9 @@ class ParameterEstimator:
             dtype=float,
         )
 
-      
-        # Remove Invalid Values
-       
+
+
+
 
         samples = samples[
             np.isfinite(samples)
@@ -86,9 +86,9 @@ class ParameterEstimator:
 
             return {}
 
-        
-        # Check Variability
-        
+
+
+
 
         sample_std = np.std(
             samples
@@ -100,9 +100,9 @@ class ParameterEstimator:
 
         estimates = {}
 
-     
-        # Normal Distribution
-      
+
+
+
 
         try:
 
@@ -124,20 +124,22 @@ class ParameterEstimator:
         except Exception:
             pass
 
-        
-        # Lognormal Distribution
-        
+
+
+
 
         if np.all(samples > 0.0):
 
             try:
 
-                shape, loc, scale = (
-                    stats.lognorm.fit(
-                        samples,
-                        floc=0,
-                    )
-                )
+
+
+
+
+                log_samples = np.log(samples)
+                shape = float(np.std(log_samples, ddof=0))
+                loc = 0.0
+                scale = float(np.exp(np.mean(log_samples)))
 
                 if (
                     np.isfinite(shape)
@@ -156,9 +158,9 @@ class ParameterEstimator:
             except Exception:
                 pass
 
-        
-        # Gamma Distribution
-       
+
+
+
 
         if np.all(samples > 0.0):
 
@@ -188,9 +190,9 @@ class ParameterEstimator:
             except Exception:
                 pass
 
-       
-        # Weibull Distribution
-       
+
+
+
 
         if np.all(samples >= 0.0):
 
@@ -220,20 +222,18 @@ class ParameterEstimator:
             except Exception:
                 pass
 
-      
-        # Exponential Distribution
-       
+
+
+
 
         if np.all(samples >= 0.0):
 
             try:
 
-                loc, scale = (
-                    stats.expon.fit(
-                        samples,
-                        floc=0,
-                    )
-                )
+
+
+                loc = 0.0
+                scale = float(np.mean(samples))
 
                 if (
                     np.isfinite(loc)
@@ -251,9 +251,9 @@ class ParameterEstimator:
 
         return estimates
 
-   
-    # Worker-Conditioned Parameter Estimation
-    
+
+
+
 
     def estimate_worker_parameters(
         self,
@@ -295,9 +295,9 @@ class ParameterEstimator:
 
         return estimates_by_worker
 
-   
-    # Worker Descriptive Statistics
-   
+
+
+
 
     def worker_descriptive_statistics(
         self,

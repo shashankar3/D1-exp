@@ -1,0 +1,86 @@
+{
+    "STABLE_BASELINE": {
+        "scenario_id": "STABLE_BASELINE",
+        "scenario_type": "STABLE",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": 0.0,
+        "drift_multiplier": 1.0,
+        "has_drift": false,
+        "drift_direction": "NONE",
+        "drift_magnitude_percent": 0.0
+    },
+    "POSITIVE_DRIFT_10": {
+        "scenario_id": "POSITIVE_DRIFT_10",
+        "scenario_type": "POSITIVE_DRIFT",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": 0.1,
+        "drift_multiplier": 1.1,
+        "has_drift": true,
+        "drift_direction": "POSITIVE",
+        "drift_magnitude_percent": 10.0
+    },
+    "POSITIVE_DRIFT_20": {
+        "scenario_id": "POSITIVE_DRIFT_20",
+        "scenario_type": "POSITIVE_DRIFT",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": 0.2,
+        "drift_multiplier": 1.2,
+        "has_drift": true,
+        "drift_direction": "POSITIVE",
+        "drift_magnitude_percent": 20.0
+    },
+    "POSITIVE_DRIFT_40": {
+        "scenario_id": "POSITIVE_DRIFT_40",
+        "scenario_type": "POSITIVE_DRIFT",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": 0.4,
+        "drift_multiplier": 1.4,
+        "has_drift": true,
+        "drift_direction": "POSITIVE",
+        "drift_magnitude_percent": 40.0
+    },
+    "NEGATIVE_DRIFT_10": {
+        "scenario_id": "NEGATIVE_DRIFT_10",
+        "scenario_type": "NEGATIVE_DRIFT",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": -0.1,
+        "drift_multiplier": 0.9,
+        "has_drift": true,
+        "drift_direction": "NEGATIVE",
+        "drift_magnitude_percent": 10.0
+    },
+    "NEGATIVE_DRIFT_20": {
+        "scenario_id": "NEGATIVE_DRIFT_20",
+        "scenario_type": "NEGATIVE_DRIFT",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": -0.2,
+        "drift_multiplier": 0.8,
+        "has_drift": true,
+        "drift_direction": "NEGATIVE",
+        "drift_magnitude_percent": 20.0
+    },
+    "NEGATIVE_DRIFT_40": {
+        "scenario_id": "NEGATIVE_DRIFT_40",
+        "scenario_type": "NEGATIVE_DRIFT",
+        "variability_level": "MEDIUM",
+        "processing_time_mean": 10.0,
+        "processing_time_std": 1.0,
+        "drift_fraction": -0.4,
+        "drift_multiplier": 0.6,
+        "has_drift": true,
+        "drift_direction": "NEGATIVE",
+        "drift_magnitude_percent": 40.0
+    }
+}

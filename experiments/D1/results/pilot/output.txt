@@ -1,0 +1,385 @@
+============================================================================
+D1 EXECUTION LOG
+Output file: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/output.txt
+Run type: INTEGRATION PILOT
+============================================================================
+============================================================================
+D1 — TIMING CUSUM EXPERIMENT
+RUN TYPE: INTEGRATION PILOT
+============================================================================
+Started UTC: 2026-12-07T22:39:05.362285+00:00
+Experiment: D1_Timing_CUSUM
+Version: 2.0
+Base seed: 20261207
+Replications per scenario: 3
+Training time: 1000.0
+Pre-drift eligible observations: 100
+Evaluation eligible observations: 100
+Target transition: ('PROCESSING', 'IDLE')
+CUSUM K: 0.5
+CUSUM H: 5.0
+
+NOTE: This is an integration pilot using the current K/H values. It is not the separate K/H calibration study.
+
+----------------------------------------------------------------------------
+LOCKED SCENARIO PLAN
+----------------------------------------------------------------------------
+01. STABLE_BASELINE | type=STABLE | variability=MEDIUM | drift=+0%
+02. POSITIVE_DRIFT_10 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+10%
+03. POSITIVE_DRIFT_20 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+20%
+04. POSITIVE_DRIFT_40 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+40%
+05. NEGATIVE_DRIFT_10 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-10%
+06. NEGATIVE_DRIFT_20 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-20%
+07. NEGATIVE_DRIFT_40 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-40%
+
+Total scenarios: 7
+Total planned replications: 21
+Scenario configuration saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_scenario_configurations.csv
+
+============================================================================
+SCENARIO 1/7: STABLE_BASELINE | type=STABLE | variability=MEDIUM | drift=+0%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 1/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 5
+Total alarms: 7
+Replication attempt runtime: 8.70 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 2/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 2
+Total alarms: 2
+Replication attempt runtime: 8.24 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 3/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+False alarms: 1
+Total alarms: 1
+Replication attempt runtime: 8.69 seconds
+
+============================================================================
+SCENARIO 2/7: POSITIVE_DRIFT_10 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+10%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 4/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 6
+False alarms: None
+Total alarms: 15
+Replication attempt runtime: 8.05 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 5/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 32
+False alarms: None
+Total alarms: 6
+Replication attempt runtime: 9.11 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 6/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 3
+False alarms: None
+Total alarms: 15
+Replication attempt runtime: 7.78 seconds
+
+============================================================================
+SCENARIO 3/7: POSITIVE_DRIFT_20 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+20%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 7/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 5
+False alarms: None
+Total alarms: 24
+Replication attempt runtime: 9.11 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 8/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 5
+False alarms: None
+Total alarms: 32
+Replication attempt runtime: 8.41 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 9/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 3
+False alarms: None
+Total alarms: 22
+Replication attempt runtime: 9.00 seconds
+
+============================================================================
+SCENARIO 4/7: POSITIVE_DRIFT_40 | type=POSITIVE_DRIFT | variability=MEDIUM | drift=+40%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 10/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 2
+False alarms: None
+Total alarms: 54
+Replication attempt runtime: 8.22 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 11/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 1
+False alarms: None
+Total alarms: 53
+Replication attempt runtime: 8.34 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 12/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 2
+False alarms: None
+Total alarms: 53
+Replication attempt runtime: 9.58 seconds
+
+============================================================================
+SCENARIO 5/7: NEGATIVE_DRIFT_10 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-10%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 13/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 10
+False alarms: None
+Total alarms: 7
+Replication attempt runtime: 8.62 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 14/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 6
+False alarms: None
+Total alarms: 13
+Replication attempt runtime: 9.41 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 15/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 4
+False alarms: None
+Total alarms: 12
+Replication attempt runtime: 6.79 seconds
+
+============================================================================
+SCENARIO 6/7: NEGATIVE_DRIFT_20 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-20%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 16/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 3
+False alarms: None
+Total alarms: 30
+Replication attempt runtime: 9.41 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 17/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 4
+False alarms: None
+Total alarms: 25
+Replication attempt runtime: 7.44 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 18/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 4
+False alarms: None
+Total alarms: 26
+Replication attempt runtime: 7.31 seconds
+
+============================================================================
+SCENARIO 7/7: NEGATIVE_DRIFT_40 | type=NEGATIVE_DRIFT | variability=MEDIUM | drift=-40%
+============================================================================
+
+----------------------------------------------------------------------------
+REPLICATION 1/3 | Overall 19/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 2
+False alarms: None
+Total alarms: 50
+Replication attempt runtime: 8.97 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 2/3 | Overall 20/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 1
+False alarms: None
+Total alarms: 52
+Replication attempt runtime: 9.64 seconds
+
+----------------------------------------------------------------------------
+REPLICATION 3/3 | Overall 21/21
+----------------------------------------------------------------------------
+Status: COMPLETED
+Eligible observations: pre=100, evaluation=100
+Detected: True | Missed: False | Delay: 2
+False alarms: None
+Total alarms: 51
+Replication attempt runtime: 8.05 seconds
+
+============================================================================
+EXPERIMENT-LEVEL EVALUATION
+============================================================================
+
+============================================================================
+PLOT GENERATION
+============================================================================
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/cusum_trace_STABLE_BASELINE_rep_000.png
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/cusum_trace_POSITIVE_DRIFT_10_rep_000.png
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/cusum_trace_NEGATIVE_DRIFT_10_rep_000.png
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/d1_detection_delay_vs_magnitude.png
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/d1_detection_rate.png
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/d1_false_alarm_behaviour_stable.png
+Plot saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/plots/d1_detection_delay_distributions_and_misses.png
+
+============================================================================
+D1 EXPERIMENT SUMMARY
+============================================================================
+Run type: INTEGRATION PILOT
+Scenarios planned: 7
+Replications planned: 21
+Replications attempted: 21
+Completed: 21
+Incomplete: 0
+Failed: 0
+Interrupted: False
+Runtime: 181.32 seconds
+
+SCENARIO-LEVEL RESULTS
+----------------------------------------------------------------------------
+
+Scenario: NEGATIVE_DRIFT_10
+Drift: NEGATIVE 10.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+Detection rate: 1.000
+Miss rate: 0.000
+Mean detection delay: 6.667 eligible residuals
+False-alarm proportion: N/A
+False alarms per 100 observations: N/A
+
+Scenario: NEGATIVE_DRIFT_20
+Drift: NEGATIVE 20.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+Detection rate: 1.000
+Miss rate: 0.000
+Mean detection delay: 3.667 eligible residuals
+False-alarm proportion: N/A
+False alarms per 100 observations: N/A
+
+Scenario: NEGATIVE_DRIFT_40
+Drift: NEGATIVE 40.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+Detection rate: 1.000
+Miss rate: 0.000
+Mean detection delay: 1.667 eligible residuals
+False-alarm proportion: N/A
+False alarms per 100 observations: N/A
+
+Scenario: POSITIVE_DRIFT_10
+Drift: POSITIVE 10.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+Detection rate: 1.000
+Miss rate: 0.000
+Mean detection delay: 13.667 eligible residuals
+False-alarm proportion: N/A
+False alarms per 100 observations: N/A
+
+Scenario: POSITIVE_DRIFT_20
+Drift: POSITIVE 20.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+Detection rate: 1.000
+Miss rate: 0.000
+Mean detection delay: 4.333 eligible residuals
+False-alarm proportion: N/A
+False alarms per 100 observations: N/A
+
+Scenario: POSITIVE_DRIFT_40
+Drift: POSITIVE 40.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+Detection rate: 1.000
+Miss rate: 0.000
+Mean detection delay: 1.667 eligible residuals
+False-alarm proportion: N/A
+False alarms per 100 observations: N/A
+
+Scenario: STABLE_BASELINE
+Drift: NONE 0.0%
+Replications: 3 | Completed: 3 | Incomplete: 0
+False-alarm proportion: 1.000
+False alarms per 100 observations: 2.667
+
+OUTPUT FILES
+----------------------------------------------------------------------------
+replication_metrics: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/aggregated/d1_replication_metrics.csv
+aggregated_metrics: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/aggregated/d1_scenario_aggregated_metrics.csv
+execution_audit: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/aggregated/d1_replication_execution_audit.csv
+eligible_timing_residuals: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_eligible_timing_residuals.csv
+target_cusum_history: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_target_cusum_history.csv
+full_monitoring_audit: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_timing_monitoring_audit.csv
+excluded_target_residuals: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_excluded_target_residuals.csv
+alarm_records: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_alarm_records.csv
+processing_duration_ground_truth: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_processing_duration_ground_truth.csv
+replication_audit: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_replication_audit.json
+scenario_configurations: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_executed_scenario_configurations.json
+run_manifest: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_run_manifest.json
+failed_replications: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_failed_replications.csv
+
+Plots generated: 7
+Finished UTC: 2026-12-07T22:42:06.686638+00:00
+============================================================================
+D1 EXPERIMENT FINISHED
+============================================================================

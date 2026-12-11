@@ -1,0 +1,87 @@
+{
+    "experiment_name": "D1_Timing_CUSUM",
+    "experiment_version": "2.0",
+    "generated_at_utc": "2026-12-07T22:42:04.873660+00:00",
+    "design": {
+        "expected_scenario_count": 7,
+        "executed_scenario_count": 7,
+        "run_type": "INTEGRATION PILOT",
+        "expected_runs_for_this_execution": 21,
+        "replications_per_scenario_for_this_execution": 3,
+        "training_time": 1000.0,
+        "pre_drift_eligible_observations": 100,
+        "evaluation_eligible_observations": 100,
+        "target_transition": [
+            "PROCESSING",
+            "IDLE"
+        ],
+        "detection_delay_unit": "ELIGIBLE_RESIDUAL_OBSERVATIONS (one-based)"
+    },
+    "execution": {
+        "executed_replications": 21,
+        "completed_replications": 21,
+        "incomplete_replications": 0,
+        "expected_runs_for_this_execution": 21,
+        "execution_matches_expected_run_count": true
+    },
+    "configuration": {
+        "base_random_seed": 20261207,
+        "seed_offsets": {
+            "system_a_behaviour": 101,
+            "system_a_workstation": 211,
+            "system_a_jobs": 307,
+            "system_a_workers": 401,
+            "system_b_markov": 503,
+            "system_b_prediction": 601
+        },
+        "cusum_reference_value": 0.5,
+        "cusum_threshold": 5.0,
+        "drift_magnitudes": [
+            0.1,
+            0.2,
+            0.4
+        ],
+        "drift_directions": [
+            "POSITIVE",
+            "NEGATIVE"
+        ],
+        "failure_probability": 0.0,
+        "gradual_drift_per_job": 0.0,
+        "online_learning_enabled": false,
+        "sliding_window_enabled": false,
+        "adaptation_enabled": false,
+        "transition_drift_detector_enabled": false,
+        "timing_cusum_enabled": true
+    },
+    "audit_totals": {
+        "target_monitoring_records": 12571,
+        "target_cusum_history_records": 4200,
+        "excluded_target_transition_records": 0,
+        "eligible_timing_residual_records": 4200,
+        "alarm_records": 550,
+        "processing_duration_ground_truth_records": 5364
+    },
+    "scenario_ids": [
+        "NEGATIVE_DRIFT_10",
+        "NEGATIVE_DRIFT_20",
+        "NEGATIVE_DRIFT_40",
+        "POSITIVE_DRIFT_10",
+        "POSITIVE_DRIFT_20",
+        "POSITIVE_DRIFT_40",
+        "STABLE_BASELINE"
+    ],
+    "output_files": {
+        "replication_metrics": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/aggregated/d1_replication_metrics.csv",
+        "scenario_aggregated_metrics": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/aggregated/d1_scenario_aggregated_metrics.csv",
+        "execution_audit": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/aggregated/d1_replication_execution_audit.csv",
+        "eligible_timing_residuals": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_eligible_timing_residuals.csv",
+        "target_cusum_history": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_target_cusum_history.csv",
+        "full_monitoring_audit": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_timing_monitoring_audit.csv",
+        "excluded_target_residuals": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_excluded_target_residuals.csv",
+        "alarm_records": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_alarm_records.csv",
+        "processing_duration_ground_truth": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/raw/d1_all_processing_duration_ground_truth.csv",
+        "replication_audit": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_replication_audit.json",
+        "scenario_configurations": "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expD1_Final/experiments/D1/results/pilot/audit/d1_executed_scenario_configurations.json",
+        "sensitivity_results": null
+    }
+}

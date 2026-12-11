@@ -1,19 +1,16 @@
+
 from copy import deepcopy
 
 from system_b.prediction.semi_markov import SemiMarkov
 
 
 class PredictionEngine:
-   
 
     def __init__(self, markov_chain):
-
         self.markov_chain = markov_chain
         self.semi_markov = SemiMarkov()
 
-    
-    # Behaviour Model Selection
-   
+
 
     def _get_behaviour_model(
         self,
@@ -21,49 +18,67 @@ class PredictionEngine:
         worker_id=None,
         machine_state=None,
     ):
-       
 
         worker_dependent_states = {
-            "SETUP",
-            "PROCESSING",
-            "REPAIR",
+            "SETUP": "observed_setups",
+            "PROCESSING": "observed_processing_cycles",
+            "REPAIR": "observed_repairs",
         }
 
         if machine_state is None:
             return behaviour_model
 
-        # Convert enum states to their names where necessary.
         state_name = getattr(
             machine_state,
             "name",
             str(machine_state),
         )
 
-        # IDLE and FAULTED are not worker-dependent.
         if state_name not in worker_dependent_states:
             return behaviour_model
 
-        if (
-            worker_id is not None
-            and hasattr(
-                behaviour_model,
-                "worker_behaviours",
-            )
-        ):
-            worker_behaviours = (
-                behaviour_model.worker_behaviours
-            )
+        if worker_id is None:
+            return behaviour_model
 
-            if worker_id in worker_behaviours:
-                return worker_behaviours[
-                    worker_id
-                ]
+        worker_behaviours = getattr(
+            behaviour_model,
+            "worker_behaviours",
+            None,
+        )
+
+        if not isinstance(worker_behaviours, dict):
+            return behaviour_model
+
+        worker_model = worker_behaviours.get(
+            str(worker_id)
+        )
+
+        if worker_model is None:
+            return behaviour_model
+
+        required_observation_field = (
+            worker_dependent_states[state_name]
+        )
+
+        observed_count = getattr(
+            worker_model,
+            required_observation_field,
+            0,
+        )
+
+        try:
+            has_observations = (
+                int(observed_count) > 0
+            )
+        except (TypeError, ValueError):
+            has_observations = False
+
+        if has_observations:
+            return worker_model
 
         return behaviour_model
 
-    
-    # Generate Machine-State Prediction
-   
+
 
     def predict(
         self,
@@ -71,7 +86,6 @@ class PredictionEngine:
         behaviour_model,
         prediction_steps=10,
     ):
-        
 
         state = deepcopy(
             operational_state
@@ -79,17 +93,11 @@ class PredictionEngine:
 
         trajectory = []
 
-        for _ in range(
-            prediction_steps
-        ):
+        for _ in range(prediction_steps):
 
-            current_state = (
-                state.machine_state
-            )
+            current_state = state.machine_state
 
-            
-            # Current worker
-            
+
 
             current_worker_id = getattr(
                 state,
@@ -97,9 +105,7 @@ class PredictionEngine:
                 None,
             )
 
-            
-            # Predict next machine state
-           
+
 
             next_state = (
                 self.markov_chain.predict_next_state(
@@ -110,9 +116,7 @@ class PredictionEngine:
             if next_state is None:
                 break
 
-           
-            # Select behavioural model
-            
+
 
             prediction_behaviour = (
                 self._get_behaviour_model(
@@ -122,8 +126,7 @@ class PredictionEngine:
                 )
             )
 
-            # Predict holding time of current state
-          
+
 
             holding_time = (
                 self.semi_markov.sample_holding_time(
@@ -140,64 +143,40 @@ class PredictionEngine:
                 float(holding_time),
             )
 
-            # Advance prediction clock
-            
+
 
             transition_time = (
                 state.simulation_time
                 + holding_time
             )
 
-            state.simulation_time = (
-                transition_time
-            )
+            state.simulation_time = transition_time
 
-           
-            # Update predicted state
-           
 
-            state.machine_state = (
-                next_state
-            )
 
-            
-            # Store prediction
-           
+            state.machine_state = next_state
+
+
 
             prediction = {
-                "current_state":
-                    current_state.name,
-
-                "holding_time":
-                    round(
-                        holding_time,
-                        2,
-                    ),
-
-                "next_state":
-                    next_state.name,
-
-                "transition_time":
-                    round(
-                        float(
-                            transition_time
-                        ),
-                        2,
-                    ),
-
-                "worker_id":
-                    current_worker_id,
+                "current_state": current_state.name,
+                "holding_time": round(
+                    holding_time,
+                    2,
+                ),
+                "next_state": next_state.name,
+                "transition_time": round(
+                    float(transition_time),
+                    2,
+                ),
+                "worker_id": current_worker_id,
             }
 
-            trajectory.append(
-                prediction
-            )
+            trajectory.append(prediction)
 
         return trajectory
 
-   
-    # Predict Incoming Job Arrivals
-   
+
 
     def predict_job_arrivals(
         self,
@@ -205,12 +184,8 @@ class PredictionEngine:
         start_time=0.0,
         prediction_count=10,
     ):
-       
 
-        current_time = float(
-            start_time
-        )
-
+        current_time = float(start_time)
         arrivals = []
 
         for job_index in range(
@@ -232,41 +207,29 @@ class PredictionEngine:
                 float(interarrival_time),
             )
 
-            current_time += (
-                interarrival_time
-            )
+            current_time += interarrival_time
 
-            arrivals.append(
-                {
-                    "job_index":
-                        job_index,
-
-                    "interarrival_time":
-                        round(
-                            interarrival_time,
-                            2,
-                        ),
-
-                    "arrival_time":
-                        round(
-                            current_time,
-                            2,
-                        ),
-                }
-            )
+            arrivals.append({
+                "job_index": job_index,
+                "interarrival_time": round(
+                    interarrival_time,
+                    2,
+                ),
+                "arrival_time": round(
+                    current_time,
+                    2,
+                ),
+            })
 
         return arrivals
 
-    
-    # Predict Next Job Arrival
-   
+
 
     def predict_next_job_arrival(
         self,
         behaviour_model,
         current_time=0.0,
     ):
-        
 
         interarrival_time = (
             self.semi_markov.sample_interarrival_time(
@@ -288,29 +251,23 @@ class PredictionEngine:
         )
 
         return {
-            "interarrival_time":
-                round(
-                    interarrival_time,
-                    2,
-                ),
-
-            "arrival_time":
-                round(
-                    arrival_time,
-                    2,
-                ),
+            "interarrival_time": round(
+                interarrival_time,
+                2,
+            ),
+            "arrival_time": round(
+                arrival_time,
+                2,
+            ),
         }
 
-    
-    # Predict Next Setup
-    
+
 
     def predict_next_setup(
         self,
         behaviour_model,
         worker_id=None,
     ):
-        
 
         prediction_behaviour = (
             self._get_behaviour_model(
@@ -330,15 +287,12 @@ class PredictionEngine:
             return None
 
         return {
-            "setup_time":
-                round(
-                    max(
-                        0.0,
-                        float(setup_time),
-                    ),
-                    2,
+            "setup_time": round(
+                max(
+                    0.0,
+                    float(setup_time),
                 ),
-
-            "worker_id":
-                worker_id,
+                2,
+            ),
+            "worker_id": worker_id,
         }

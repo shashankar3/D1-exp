@@ -3,9 +3,9 @@ import math
 
 class SemiMarkov:
 
-    
-    # Generic Duration Sampler
-    
+
+
+
 
     def __sample_duration(
         self,
@@ -13,9 +13,9 @@ class SemiMarkov:
         mean_time,
     ):
 
-        
-        # Validate learned mean
-        
+
+
+
 
         valid_mean = None
 
@@ -42,9 +42,9 @@ class SemiMarkov:
 
                 valid_mean = None
 
-        
-        # Near-Zero Duration
-        
+
+
+
 
         ZERO_TIME_THRESHOLD = 1e-6
 
@@ -55,9 +55,9 @@ class SemiMarkov:
 
             return valid_mean
 
-       
-        # Sample from learned distribution.
-      
+
+
+
 
         if distribution is not None:
 
@@ -75,9 +75,9 @@ class SemiMarkov:
                         distribution_object.rvs()
                     )
 
-                   
-                    # Validate sampled value
-                   
+
+
+
 
                     if (
                         math.isfinite(
@@ -86,7 +86,7 @@ class SemiMarkov:
                         and sampled_time >= 0.0
                     ):
 
-                       
+
 
                         if (
                             valid_mean is not None
@@ -121,24 +121,24 @@ class SemiMarkov:
 
                 pass
 
-       
-        
-        # Use learned mean duration.
-        
+
+
+
+
 
         if valid_mean is not None:
 
             return valid_mean
 
-       
-        # No valid knowledge available
-        
+
+
+
 
         return None
 
-    
-    # Machine-State Holding Time
-    
+
+
+
 
     def sample_holding_time(
         self,
@@ -150,9 +150,9 @@ class SemiMarkov:
 
         mean_time = None
 
-       
-        # IDLE
-       
+
+
+
 
         if current_state.name == "IDLE":
 
@@ -164,9 +164,9 @@ class SemiMarkov:
                 behaviour_model.mean_idle_time
             )
 
-       
-        # SETUP
-       
+
+
+
 
         elif current_state.name == "SETUP":
 
@@ -178,9 +178,9 @@ class SemiMarkov:
                 behaviour_model.mean_setup_time
             )
 
-        
-        # PROCESSING
-        
+
+
+
 
         elif current_state.name == "PROCESSING":
 
@@ -192,9 +192,9 @@ class SemiMarkov:
                 behaviour_model.processing_mean
             )
 
-       
-        # FAULTED
-        
+
+
+
 
         elif current_state.name == "FAULTED":
 
@@ -206,9 +206,9 @@ class SemiMarkov:
                 behaviour_model.mean_fault_response_time
             )
 
-       
-        # REPAIR
-       
+
+
+
 
         elif current_state.name == "REPAIR":
 
@@ -220,9 +220,9 @@ class SemiMarkov:
                 behaviour_model.mean_repair_time
             )
 
-        
-        # Unknown State
-        
+
+
+
 
         else:
 
@@ -233,9 +233,9 @@ class SemiMarkov:
             mean_time,
         )
 
-    
-    # Job Inter-Arrival Time
-    
+
+
+
 
     def sample_interarrival_time(
         self,
@@ -255,9 +255,9 @@ class SemiMarkov:
             mean_time,
         )
 
-  
-    # Setup Time
-   
+
+
+
 
     def sample_setup_time(
         self,
